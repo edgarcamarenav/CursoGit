@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif; /*Arial o una sans-serif*/
+  background-color: #cac7e9; /*color gris suave*/
+}
+
+h1 {
+  text-align: center; /*Centrar texto del titulo*/
+}
+
+form {
+  display: flex; /*Contenedor flex*/
+  flex-direction: column; /*Acomoda los elementos en columna*/
+  max-width: 300px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px; /*Borde redondo del contenedor*/
+}
+
+label {
+  margin-top: 10px; /*Separacion del label con el input o elemento superior*/
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+input:hover {
+  border-color: #999;
+}
+
+input:disabled {
+  background-color: #f2f2f2;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer; /*Apuntador cambia al colocarlo en el botón*/
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #0056b3; /*Botón cambia de color al colocar el apuntador del mouse*/
+}
