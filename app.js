@@ -1,3 +1,4 @@
+//Se agrega archvio en VS
 
 // PASO 1️⃣: Escuchamos cuando el usuario envía el formulario
 //Busca el form en la página          //activa el evento al enviarse  (Se ejecuta la función)
